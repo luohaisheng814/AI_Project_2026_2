@@ -88,6 +88,16 @@ const clearW = { cls: "clear", temp: 22, feels: 22, wind: 2, precipProb: 5 };
 ok("天气: 雨天室内高于海边", MX.weatherScore(market, rainW) > MX.weatherScore(beach, rainW));
 ok("天气: 晴天海边高于市场", MX.weatherScore(beach, clearW) > MX.weatherScore(market, clearW));
 ok("天气: 没天气时不加不减", MX.weatherScore(beach, null) === 0);
+(function () {
+  const wx = sandbox.BusanWeather;
+  const oldFit = wx.fitOf;
+  wx.fitOf = () => 100;
+  const high = MX.weatherScore(beach, clearW);
+  wx.fitOf = () => 0;
+  const low = MX.weatherScore(beach, rainW);
+  wx.fitOf = oldFit;
+  ok("天气: 分数区间为 ±26", high <= 26 && low >= -26, high + " / " + low);
+})();
 
 /* ---------- 5. 综合排序（核心） ---------- */
 const posNampo = { lat: 35.0966, lng: 129.0306 };             // 南浦洞/札嘎其一带

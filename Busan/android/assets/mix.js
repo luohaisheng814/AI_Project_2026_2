@@ -103,7 +103,7 @@
     var WX = global.BusanWeather;
     if (!WX || typeof WX.fitOf !== "function") return 0;
     var fit = num(WX.fitOf(spot.id, w), 62);
-    return Math.max(-26, Math.min(28, (fit - 62) * 0.8));
+    return Math.max(-26, Math.min(26, (fit - 62) * 0.8));
   }
 
   /** 大家打过的分也是输入之一，权重刻意压低，不让它盖过时间/天气。 */
