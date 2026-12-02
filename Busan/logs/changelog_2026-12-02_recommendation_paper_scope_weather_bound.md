@@ -46,3 +46,9 @@ v2.8 新增的 1 项断言为天气分区间校验；v3.1 脚本未改动，结�
 - 论文重构稿：`Busan_Travel_Assistant_HCI2027_ZH_v34.docx`
 - 修订对照清单：`论文修订对照清单_v34.md`
 - 项目仓库：https://github.com/luohaisheng814/AI_Project_2026_2
+
+## 五、提交记录
+
+- 提交：`696f132` `fix(mix): align weather score bounds to ±26`
+- 分支：`main`
+- 推送：`origin/main` 已同步
