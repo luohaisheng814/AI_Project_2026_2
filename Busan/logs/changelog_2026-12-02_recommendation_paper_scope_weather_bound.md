@@ -50,6 +50,6 @@ v2.8 新增的 1 项断言为天气分区间校验；v3.1 脚本未改动，结�
 
 ## 五、提交记录
 
-- 提交：`696f132` `fix(mix): align weather score bounds to ±26`
+- 提交：`696f132` `fix(mix): align weather score bounds to ±26`；`ee71aa9` `docs: record 696f132 in recommendation scope changelog`；`568ecbe` `docs: record v3.4 manuscript deliverables in scope changelog`
 - 分支：`main`
 - 推送：`origin/main` 已同步
